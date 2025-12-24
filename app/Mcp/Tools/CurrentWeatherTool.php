@@ -9,6 +9,8 @@ use Laravel\Mcp\Server\Tool;
 
 class CurrentWeatherTool extends Tool
 {
+    protected string $name = 'currentWeather';
+
     /**
      * The tool's description.
      */
